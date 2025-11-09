@@ -1,0 +1,1 @@
+#__next__() is the main keyword used in python memory to handle the pointer or t move on the next pointer
